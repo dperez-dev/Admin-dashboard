@@ -9,12 +9,19 @@
     gap: 10px;
     
 }
+.icon-height{
+    height: 30px;
+    padding: 5px;
+}
 
 .sidebar{
     grid-column: 1;
     background-color: #212738;
     color: white;
 }
+    #sidebar-header{
+        margin-left: 40px;
+    }
 .main-content{
     display: grid;
     grid-column: 2;
@@ -47,7 +54,7 @@
         .article-cards{
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 15px;
+            gap: 10px;
         }   
             .card-style{
                 color: black;
@@ -55,6 +62,7 @@
                 box-shadow: 0px 3px #57c4e586;
                 border-radius: 5px;
             }
+            
 
 .article-sidebar{
     grid-column: 2;
